@@ -1,9 +1,9 @@
 variable "access_key" {
-	default = "YOUR_ACCESS_KEY"
+	default = "access_key"
 }
 variable "secret_key" {
-	default = "YOUR_SECRET_KEY"
+	default = "secret_key"
 }
 variable "region" {
-    default = "your-region"
+    default = "eu-west-2"
 }
